@@ -29,12 +29,12 @@
   "@context": "https://schema.org",
   "@graph": [
    {
-    "@type": "Restaurant",
+    "@type": ["Restaurant","LodgingBusiness","TouristAttraction","EventVenue"],
     "@id": "https://www.longyuannz.cn/#business",
     "name": "龙苑农庄",
     "url": "https://www.longyuannz.cn/farm.html",
     "servesCuisine": ["客家菜", "农家菜", "粤北特色菜"],
-    "priceRange": "¥¥",
+    "priceRange": "¥30-50",
     "currenciesAccepted": "CNY",
     "address": {
      "@type": "PostalAddress",
@@ -48,7 +48,44 @@
     "telephone": "+86-13435118194",
     "image": "https://www.longyuannz.cn/images/farm/farm-hall.webp",
     "acceptsReservations": true,
-    "hasMenu": "https://www.longyuannz.cn/farm.html#dishes",
+    "maximumAttendeeCapacity": 600,
+    "petsAllowed": true,
+    "hasMenu": {
+     "@type": "Menu",
+     "@id": "https://www.longyuannz.cn/#menu",
+     "name": "龙苑农庄特色菜单",
+     "url": "https://www.longyuannz.cn/farm.html#dishes",
+     "inLanguage": "zh-CN",
+     "hasMenuSection": [
+      {
+       "@type": "MenuSection",
+       "name": "央视《味道》推荐招牌",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "石斛煲鸡", "description": "国家地理标志美食，农庄自养土鸡配铁皮石斛慢火炖煮，央视CCTV-10《味道》栏目推荐菜。", "image": "https://www.longyuannz.cn/images/food/food-shihu-soup.webp" },
+        { "@type": "MenuItem", "name": "炒宰相粉", "description": "张九龄故里非遗美食，始兴传统手工米粉猛火快炒，镬气十足。", "image": "https://www.longyuannz.cn/images/food/food-zaixiangfen.webp" },
+        { "@type": "MenuItem", "name": "手工肉丸", "description": "手工捶打客家肉丸，央视CCTV-10《味道》栏目推荐菜。", "image": "https://www.longyuannz.cn/images/food/food-chicken.webp" }
+       ]
+      },
+      {
+       "@type": "MenuSection",
+       "name": "客家经典",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "客家酿豆腐", "description": "传统手工石磨豆腐酿入土猪肉馅，嫩滑鲜美。", "image": "https://www.longyuannz.cn/images/food/food-doufu.webp" },
+        { "@type": "MenuItem", "name": "碌鸭", "description": "客家经典碌鸭做法，秘制酱料慢碌入味。", "image": "https://www.longyuannz.cn/images/food/food-duck.webp" },
+        { "@type": "MenuItem", "name": "芝麻烧鸡", "description": "农庄自养土鸡现杀现做，皮脆肉嫩，撒芝麻提香。", "image": "https://www.longyuannz.cn/images/food/food-chicken.webp" }
+       ]
+      },
+      {
+       "@type": "MenuSection",
+       "name": "山泉河鲜与家常",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "山泉大盆鱼", "description": "山泉鱼塘现捞鲩鱼、鲫鱼、鲤鱼、鳙鱼，一盆炖煮，鲜美无比。", "image": "https://www.longyuannz.cn/images/food/food-fish.webp" },
+        { "@type": "MenuItem", "name": "酸甜排骨", "description": "经典粤菜风味，酸甜可口，老少皆宜。", "image": "https://www.longyuannz.cn/images/food/food-ribs.webp" },
+        { "@type": "MenuItem", "name": "炭烧肉", "description": "传统炭火慢烤，外酥里嫩。", "image": "https://www.longyuannz.cn/images/food/food-roast-meat.webp" }
+       ]
+      }
+     ]
+    },
     "openingHoursSpecification": [
      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:00", "closes": "22:00" }
     ]
@@ -361,7 +398,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-   { "@type": "Question", "name": "宴会大厅最多能坐多少人？", "acceptedAnswer": { "@type": "Answer", "text": "宴会大厅分上下两层，单层可容纳600+人约60桌，全庄单次可同时接待600人用餐，并设7个独立包间。" } },
+   { "@type": "Question", "name": "宴会大厅最多能坐多少人？", "acceptedAnswer": { "@type": "Answer", "text": "宴会大厅分上下两层，面积共约600㎡，全庄单次可同时接待600人用餐、约60桌，并设7个独立包间。" } },
    { "@type": "Question", "name": "有哪些必点招牌菜？", "acceptedAnswer": { "@type": "Answer", "text": "招牌包括国家地理标志美食石斛煲鸡、始兴非遗炒宰相粉、手工石磨客家酿豆腐、自养土鸡芝麻烧鸡、山泉鱼塘大盆鱼、客家经典碌鸭等。" } },
    { "@type": "Question", "name": "电动车能充电吗？", "acceptedAnswer": { "@type": "Answer", "text": "可以，农庄门口配120KW快充2把枪，民宿门口配7KW慢充2把枪。" } },
    { "@type": "Question", "name": "食材新鲜吗？有自家供应吗？", "acceptedAnswer": { "@type": "Answer", "text": "农庄常年自养鸡鸭鹅100+只，与周边农家菜地合作使用有机肥种植，山泉鱼塘现捞鲜鱼，厨房按星级酒店标准建设。" } }

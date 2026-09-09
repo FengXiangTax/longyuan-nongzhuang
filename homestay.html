@@ -29,7 +29,7 @@
   "@context": "https://schema.org",
   "@graph": [
    {
-    "@type": "LodgingBusiness",
+    "@type": ["Restaurant","LodgingBusiness","TouristAttraction","EventVenue"],
     "@id": "https://www.longyuannz.cn/#business",
     "name": "龙苑农庄民宿",
     "url": "https://www.longyuannz.cn/homestay.html",
@@ -45,15 +45,18 @@
     "geo": { "@type": "GeoCoordinates", "latitude": 24.8732, "longitude": 113.9584 },
     "telephone": "+86-13435118194",
     "image": "https://www.longyuannz.cn/images/homestay/room-king.webp",
-    "priceRange": "¥",
-    "numberOfRooms": "30",
+    "priceRange": "¥30-50",
+    "numberOfRooms": 30,
+    "petsAllowed": true,
     "checkinTime": "14:00",
     "checkoutTime": "12:00",
     "amenityFeature": [
      {"@type": "LocationFeatureSpecification", "name": "免费WiFi", "value": "1000M光纤"},
      {"@type": "LocationFeatureSpecification", "name": "免费停车", "value": "50+车位"},
      {"@type": "LocationFeatureSpecification", "name": "充电桩", "value": "120KW快充+7KW慢充"},
-     {"@type": "LocationFeatureSpecification", "name": "独立卫浴", "value": "全部房型"}
+     {"@type": "LocationFeatureSpecification", "name": "独立卫浴", "value": "全部房型"},
+     {"@type": "LocationFeatureSpecification", "name": "可携带宠物", "value": "允许携带宠物入住，请提前电话告知"},
+     {"@type": "LocationFeatureSpecification", "name": "楼层", "value": "独立5层民宿楼房"}
     ]
    },
    {

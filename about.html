@@ -29,7 +29,7 @@
   "@context": "https://schema.org",
   "@graph": [
    {
-    "@type": "Organization",
+    "@type": ["Restaurant","LodgingBusiness","TouristAttraction","EventVenue"],
     "@id": "https://www.longyuannz.cn/#business",
     "name": "龙苑农庄",
     "url": "https://www.longyuannz.cn/about.html",
@@ -49,8 +49,34 @@
     },
     "telephone": "+86-13435118194",
     "image": "https://www.longyuannz.cn/images/farm/farm-exterior.webp",
+    "priceRange": "¥30-50",
+    "petsAllowed": true,
+    "numberOfRooms": 30,
+    "maximumAttendeeCapacity": 600,
     "areaServed": "韶关始兴县隘子镇",
-    "award": ["央视《味道》栏目推荐品牌", "韶州客家菜特色店"]
+    "award": ["央视《味道》栏目推荐品牌", "广东卫视《湾区焦点报道》专题报道", "韶州客家菜特色店", "韶关市三星级乡村旅游民宿"],
+    "video": [
+     {
+      "@type": "VideoObject",
+      "name": "央视CCTV-10《味道》记忆中的年味—韶关年味",
+      "description": "中央电视台科教频道CCTV-10《味道》栏目走进龙苑农庄，专题报道石斛煲鸡、炒宰相粉、手工肉丸三道客家招牌菜。",
+      "thumbnailUrl": ["https://p2.img.cctvpic.com/fmspic/2018/02/24/8704d14005bd44bbbb3f5d93cbd4652a-1450.jpg"],
+      "uploadDate": "2018-02-24",
+      "embedUrl": "https://tv.cctv.com/2018/02/24/VIDEyAd4R15zXhuBlPBkuvvH180224.shtml",
+      "publisher": { "@type": "Organization", "name": "中央广播电视总台 CCTV-10 科教频道" },
+      "inLanguage": "zh-CN"
+     },
+     {
+      "@type": "VideoObject",
+      "name": "广东卫视《湾区焦点报道》专题报道龙苑农庄",
+      "description": "广东广播电视台《湾区焦点报道》栏目走进韶关始兴隘子镇龙苑农庄，专题报道客家美食与乡村民宿。",
+      "thumbnailUrl": ["https://www.longyuannz.cn/images/farm/farm-exterior.webp"],
+      "uploadDate": "2025-12-08",
+      "embedUrl": "https://m.itouchtv.cn/video/58f3b4091e1ae907c73eae3b4c4e0204",
+      "publisher": { "@type": "Organization", "name": "广东广播电视台" },
+      "inLanguage": "zh-CN"
+     }
+    ]
    },
    {
     "@type": "BreadcrumbList",

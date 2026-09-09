@@ -43,7 +43,7 @@
     }
    },
    {
-    "@type": "LocalBusiness",
+    "@type": ["Restaurant","LodgingBusiness","TouristAttraction","EventVenue"],
     "@id": "https://www.longyuannz.cn/#business",
     "name": "龙苑农庄",
     "alternateName": "龙苑农庄民宿",
@@ -54,9 +54,8 @@
     ],
     "logo": "https://www.longyuannz.cn/images/logo/logo.webp",
     "description": "龙苑农庄位于韶关始兴县隘子镇，集客家美食餐饮与精品民宿于一体，央视《味道》推荐，2010年成立至今营业16年。",
-    "@type": "Restaurant",
     "servesCuisine": ["客家菜", "农家菜", "粤北特色菜"],
-    "priceRange": "¥¥",
+    "priceRange": "¥30-50",
     "currenciesAccepted": "CNY",
     "address": {
      "@type": "PostalAddress",
@@ -76,8 +75,68 @@
      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:00", "closes": "22:00" }
     ],
     "acceptsReservations": true,
-    "hasMenu": "https://www.longyuannz.cn/farm.html",
+    "petsAllowed": true,
+    "numberOfRooms": 30,
+    "maximumAttendeeCapacity": 600,
+    "hasMenu": {
+     "@type": "Menu",
+     "@id": "https://www.longyuannz.cn/#menu",
+     "name": "龙苑农庄特色菜单",
+     "url": "https://www.longyuannz.cn/farm.html#dishes",
+     "inLanguage": "zh-CN",
+     "hasMenuSection": [
+      {
+       "@type": "MenuSection",
+       "name": "央视《味道》推荐招牌",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "石斛煲鸡", "description": "国家地理标志美食，农庄自养土鸡配铁皮石斛慢火炖煮，央视CCTV-10《味道》栏目推荐菜。", "image": "https://www.longyuannz.cn/images/food/food-shihu-soup.webp" },
+        { "@type": "MenuItem", "name": "炒宰相粉", "description": "张九龄故里非遗美食，始兴传统手工米粉猛火快炒，镬气十足。", "image": "https://www.longyuannz.cn/images/food/food-zaixiangfen.webp" },
+        { "@type": "MenuItem", "name": "手工肉丸", "description": "手工捶打客家肉丸，央视CCTV-10《味道》栏目推荐菜。", "image": "https://www.longyuannz.cn/images/food/food-chicken.webp" }
+       ]
+      },
+      {
+       "@type": "MenuSection",
+       "name": "客家经典",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "客家酿豆腐", "description": "传统手工石磨豆腐酿入土猪肉馅，嫩滑鲜美。", "image": "https://www.longyuannz.cn/images/food/food-doufu.webp" },
+        { "@type": "MenuItem", "name": "碌鸭", "description": "客家经典碌鸭做法，秘制酱料慢碌入味。", "image": "https://www.longyuannz.cn/images/food/food-duck.webp" },
+        { "@type": "MenuItem", "name": "芝麻烧鸡", "description": "农庄自养土鸡现杀现做，皮脆肉嫩，撒芝麻提香。", "image": "https://www.longyuannz.cn/images/food/food-chicken.webp" }
+       ]
+      },
+      {
+       "@type": "MenuSection",
+       "name": "山泉河鲜与家常",
+       "hasMenuItem": [
+        { "@type": "MenuItem", "name": "山泉大盆鱼", "description": "山泉鱼塘现捞鲩鱼、鲫鱼、鲤鱼、鳙鱼，一盆炖煮，鲜美无比。", "image": "https://www.longyuannz.cn/images/food/food-fish.webp" },
+        { "@type": "MenuItem", "name": "酸甜排骨", "description": "经典粤菜风味，酸甜可口，老少皆宜。", "image": "https://www.longyuannz.cn/images/food/food-ribs.webp" },
+        { "@type": "MenuItem", "name": "炭烧肉", "description": "传统炭火慢烤，外酥里嫩。", "image": "https://www.longyuannz.cn/images/food/food-roast-meat.webp" }
+       ]
+      }
+     ]
+    },
     "tourBookingPage": "https://www.longyuannz.cn/contact.html",
+    "video": [
+     {
+      "@type": "VideoObject",
+      "name": "央视CCTV-10《味道》记忆中的年味—韶关年味",
+      "description": "中央电视台科教频道CCTV-10《味道》栏目走进龙苑农庄，专题报道石斛煲鸡、炒宰相粉、手工肉丸三道客家招牌菜。",
+      "thumbnailUrl": ["https://p2.img.cctvpic.com/fmspic/2018/02/24/8704d14005bd44bbbb3f5d93cbd4652a-1450.jpg"],
+      "uploadDate": "2018-02-24",
+      "embedUrl": "https://tv.cctv.com/2018/02/24/VIDEyAd4R15zXhuBlPBkuvvH180224.shtml",
+      "publisher": { "@type": "Organization", "name": "中央广播电视总台 CCTV-10 科教频道" },
+      "inLanguage": "zh-CN"
+     },
+     {
+      "@type": "VideoObject",
+      "name": "广东卫视《湾区焦点报道》专题报道龙苑农庄",
+      "description": "广东广播电视台《湾区焦点报道》栏目走进韶关始兴隘子镇龙苑农庄，专题报道客家美食与乡村民宿。",
+      "thumbnailUrl": ["https://www.longyuannz.cn/images/farm/farm-exterior.webp"],
+      "uploadDate": "2025-12-08",
+      "embedUrl": "https://m.itouchtv.cn/video/58f3b4091e1ae907c73eae3b4c4e0204",
+      "publisher": { "@type": "Organization", "name": "广东广播电视台" },
+      "inLanguage": "zh-CN"
+     }
+    ],
     "review": [
      {
       "@type": "Review",
