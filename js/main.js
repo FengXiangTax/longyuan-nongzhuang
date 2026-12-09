@@ -275,11 +275,18 @@
       payload.set('_subject', '【龙苑农庄官网】新意见反馈 - ' + (name.value.trim() || '访客'));
       payload.delete('_honey');
 
+      // 第三方转发服务偶发挂起，设 10 秒超时，避免用户无限卡在「提交中…」
+      var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var timeoutId = controller ? setTimeout(function () { controller.abort(); }, 10000) : null;
+      function clearTimer() { if (timeoutId) { clearTimeout(timeoutId); timeoutId = null; } }
+
       fetch(form.action, {
         method: 'POST',
         body: payload,
-        headers: { 'Accept': 'application/json' }
+        headers: { 'Accept': 'application/json' },
+        signal: controller ? controller.signal : undefined
       }).then(function (res) {
+        clearTimer();
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
       }).then(function (data) {
@@ -290,6 +297,7 @@
         }
         showSuccess();
       }).catch(function () {
+        clearTimer();
         showFailure();
       });
     });
