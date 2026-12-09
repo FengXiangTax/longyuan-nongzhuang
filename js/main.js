@@ -236,15 +236,62 @@
 
       if (!valid) return;
 
-      // Show success
-      var successEl = form.querySelector('.form-success');
-      if (successEl) {
-        form.querySelector('.form-fields').style.display = 'none';
-        successEl.classList.add('show');
-      } else {
-        alert('提交成功！感谢您的留言，我们会尽快与您联系。');
-        form.reset();
+      // ─── 真正发送：POST 到 FormSubmit，转发到农庄邮箱 ───
+      var submitBtn = form.querySelector('[type="submit"]');
+      var originalLabel = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = '提交中…'; }
+
+      function showSuccess() {
+        var successEl = form.querySelector('.form-success');
+        if (successEl) {
+          form.querySelector('.form-fields').style.display = 'none';
+          successEl.classList.add('show');
+        } else {
+          alert('提交成功！感谢您的留言，我们会尽快与您联系。');
+          form.reset();
+        }
       }
+
+      function showFailure() {
+        if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = originalLabel; }
+        var note = form.querySelector('.form-send-error');
+        if (!note) {
+          note = document.createElement('p');
+          note.className = 'form-send-error';
+          note.style.cssText = 'color:#C9622E;font-size:.82rem;margin-top:.6rem;line-height:1.6;';
+          form.querySelector('.form-fields').appendChild(note);
+        }
+        note.innerHTML = '网络繁忙，留言暂时没能发出。请直接致电 <strong>134 3511 8194</strong> 或发邮件至 <strong>market@longyuannz.cn</strong>，我们一定会收到。';
+      }
+
+      // 反馈类型由英文值转为中文，邮件里更直观
+      var categoryEl = form.querySelector('[name="category"]');
+      var categoryText = '';
+      if (categoryEl && categoryEl.value) {
+        categoryText = categoryEl.options[categoryEl.selectedIndex].text;
+      }
+      var payload = new FormData(form);
+      payload.set('category', categoryText || '未选择');
+      payload.set('_subject', '【龙苑农庄官网】新意见反馈 - ' + (name.value.trim() || '访客'));
+      payload.delete('_honey');
+
+      fetch(form.action, {
+        method: 'POST',
+        body: payload,
+        headers: { 'Accept': 'application/json' }
+      }).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      }).then(function (data) {
+        if (data && data.success === false) {
+          // FormSubmit 未激活或拒绝，如实告知，避免用户误以为已送达
+          showFailure();
+          return;
+        }
+        showSuccess();
+      }).catch(function () {
+        showFailure();
+      });
     });
   }
 
