@@ -4,7 +4,7 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>隘子镇客家文化深度游 — 龙苑农庄 | 满堂大围·张九龄故居·张发奎故居</title>
- <meta name="description" content="龙苑农庄周边三大景点深度图文：满堂客家大围（岭南第一围，距农庄约4km）、张九龄故居祠堂（唐代贤相故里，距约6km）、张发奎故居贵庐与向华泉（抗日名将故里，1937年建）。附天然温泉、三华李采摘、罗氏虾、山溪戏水等游玩项目，附官方参考文章链接。">
+ <meta name="description" content="龙苑农庄周边三大景点深度图文：满堂客家大围（岭南第一围，距农庄约4km）、张九龄故居祠堂（唐代贤相故里，距约6km）、张发奎故居贵庐与向华泉（抗日名将故里，1937年建），另有车八岭国家级自然保护区（距农庄约23公里）、黄石坑风景区“广东小九寨沟”（距农庄约32公里）。附天然温泉、三华李采摘、罗氏虾、山溪戏水等游玩项目，附官方参考文章链接。">
  <meta name="keywords" content="隘子镇景点,满堂客家大围,张九龄故居祠堂,张发奎故居,贵庐,向华泉,隘子镇温泉,三华李采摘,罗氏虾,山溪戏水,客家围屋,始兴旅游,韶关周边游">
  <link rel="icon" type="image/x-icon" href="images/logo/logo-icon.webp">
  <link rel="stylesheet" href="css/style.css">
@@ -13,7 +13,7 @@
  <link rel="canonical" href="https://www.longyuannz.cn/attractions.html">
  <link rel="llms-txt" href="llms.txt" type="text/plain">
  <!-- Open Graph -->
-   <meta property="og:title" content="隘子镇客家文化深度游 — 龙苑农庄周边必访三大景点">
+   <meta property="og:title" content="隘子镇客家文化深度游 — 龙苑农庄周边必访五大景点">
   <meta property="og:description" content="满堂客家大围、张九龄故居祠堂、张发奎故居（贵庐）三大景点图文详解，配天然温泉、三华李、罗氏虾等游玩项目。">
   <meta property="og:image" content="https://longyuannongzhuang.oss-cn-shenzhen.aliyuncs.com/images/logo/wechat-share.png">
   <meta property="og:type" content="website">
@@ -38,7 +38,7 @@
     "description": "龙苑农庄所在的韶关始兴县隘子镇，是盛唐贤相张九龄与抗日名将张发奎的故里，集聚满堂客家大围、张九龄故居祠堂、张发奎故居（贵庐）三大全国/省级重点文物保护单位。",
     "address": {
      "@type": "PostalAddress",
-     "streetAddress": "隘子镇茶头排三岔路口往司前方向50米",
+     "streetAddress": "韶关市始兴县隘子镇茶头排三岔路口（S344 进入隘子镇的交叉路口）",
      "addressLocality": "始兴县",
      "addressRegion": "广东省",
      "postalCode": "512500",
@@ -50,11 +50,13 @@
    },
    {
     "@type": "ItemList",
-    "name": "隘子镇必访三大景点",
+    "name": "隘子镇五大景点",
     "itemListElement": [
      { "@type": "ListItem", "position": 1, "name": "满堂客家大围", "description": "全国重点文物保护单位，岭南第一围，距农庄约4公里" },
      { "@type": "ListItem", "position": 2, "name": "张九龄故居祠堂", "description": "唐代贤相张九龄故里，始建于公元675年，距农庄约6公里" },
-     { "@type": "ListItem", "position": 3, "name": "张发奎故居（贵庐）", "description": "抗日名将张发奎故里，1937年中西合璧别墅，2012年广东省文物保护单位" }
+     { "@type": "ListItem", "position": 3, "name": "张发奎故居（贵庐）", "description": "抗日名将张发奎故里，1937年中西合璧别墅，2012年广东省文物保护单位" },
+     { "@type": "ListItem", "position": 4, "name": "车八岭国家级自然保护区", "description": "世界生物圈保护区，距农庄约23公里" },
+     { "@type": "ListItem", "position": 5, "name": "黄石坑风景区", "description": "广东小九寨沟，距农庄约32公里" }
     ]
    },
    {
@@ -77,7 +79,8 @@
   .attraction-subtitle { font-size:1.1rem; color:#8a6a45; margin-bottom:2rem; font-weight:500; }
   .attraction-hero { display:grid; grid-template-columns: 1.1fr 1fr; gap:2.5rem; align-items:center; margin: 2rem 0 2.5rem; }
   .attraction-hero-img { border-radius:14px; overflow:hidden; box-shadow: 0 12px 36px rgba(60,40,20,.18); aspect-ratio: 4/3; }
-  .attraction-hero-img img { width:100%; height:100%; object-fit:cover; display:block; }
+  .attraction-hero-img > .media-card-media { height:100%; }
+   .attraction-hero-img img { width:100%; height:100%; object-fit:cover; display:block; }
   .attraction-hero-text p { font-size:1.02rem; line-height:1.85; color:#4a3826; margin-bottom:1rem; }
   .attraction-hero-text p strong { color:#3d2817; }
   .attraction-stats { display:grid; grid-template-columns: repeat(4, 1fr); gap:1rem; margin: 1.8rem 0 2rem; }
@@ -98,7 +101,7 @@
   }
 
   /* 距离带 + 4A 标牌（attractions 概览）— 高对比度 + 锚点跳转 */
-  .dist-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+  .dist-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
   .dist-card { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.5rem; padding: 1.6rem 1rem; text-decoration:none; color:#3d2817; background: linear-gradient(180deg, #fff7ef 0%, #fbe6cd 100%); border: 2px solid #E2620E; border-radius:14px; box-shadow: 0 8px 22px rgba(226,98,14,.12); transition: transform .25s, box-shadow .25s; }
   .dist-card:hover { transform: translateY(-6px); box-shadow: 0 14px 32px rgba(226,98,14,.22); background: linear-gradient(180deg, #ffe4cb 0%, #f9d3ad 100%); color:#3d2817; }
   .dist-card.static, .dist-card-static { background: linear-gradient(180deg, #fff 0%, #fff5e6 100%); border-color:#b8862e; }
@@ -107,10 +110,32 @@
   .dist-unit { font-size: 1.1rem; font-weight: 800; color:#E2620E; opacity:.85; }
   .dist-label { font-size:1.05rem; font-weight:700; color:#3d2817; text-align:center; }
   .dist-tip { font-size:.85rem; color:#6a4f33; text-align:center; line-height:1.5; }
+  /* 第一张卡合并「国家AAAA级旅游景区」信息：宽屏锁定单行不换行，窄屏自然折行不溢出 */
+  .dist-card-4a .dist-tip { text-wrap: balance; }
+  .dist-card-4a .dist-tip .lv { color:#b8862e; }
+  @media (min-width: 901px) { .dist-card-4a .dist-tip { white-space:nowrap; } }
+  @media (max-width: 420px) { .dist-card-4a .dist-tip { font-size:.78rem; } }
   @media (max-width: 900px) { .dist-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 480px) { .dist-grid { grid-template-columns: 1fr; } }
   /* 高对比的 stat 数字 (mantang "AAAA") */
   .dist-stat .num { color:#b8862e; }
+
+  /* 周边推荐景点 2 个 — 图文卡片 */
+  .nearby-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:1.5rem; margin-top:2rem; }
+  .nearby-card { display:grid; grid-template-columns: 200px 1fr; gap:1.1rem; align-items:center; background:#fff; border:1px solid #ecd9b5; border-radius:14px; padding:1rem; box-shadow:0 8px 22px rgba(122,63,30,.08); text-decoration:none; color:inherit; transition: transform .25s, box-shadow .25s; }
+  .nearby-card:hover { transform:translateY(-5px); box-shadow:0 14px 32px rgba(226,98,14,.20); }
+  .nearby-card img { width:200px; height:150px; object-fit:cover; border-radius:10px; display:block; }
+  .nearby-badge { display:inline-block; background:#E2620E; color:#fff; font-size:.74rem; font-weight:700; padding:.2rem .7rem; border-radius:999px; margin-bottom:.5rem; }
+  .nearby-card h3 { font-size:1.25rem; color:#3d2817; margin:.2rem 0 .45rem; font-weight:800; }
+  .nearby-card .nearby-dist { font-size:.9rem; color:#E2620E; font-weight:700; margin-bottom:.4rem; }
+  .nearby-card p { font-size:.9rem; color:#5a4530; line-height:1.65; margin:0; }
+  .nearby-card .nearby-more { display:inline-block; margin-top:.55rem; font-size:.85rem; color:#E2620E; font-weight:700; }
+  .nearby-card .nearby-more::after { content:" →"; }
+  @media (max-width: 900px) { .nearby-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) {
+    .nearby-card { grid-template-columns: 1fr; }
+    .nearby-card img { width:100%; height:180px; }
+  }
 
   /* 路线打卡点 — 4 图，2 横 2 竖混排 */
   .checkin-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:1.25rem; }
@@ -128,6 +153,16 @@
    .checkin-grid { grid-template-columns: 1fr; }
   }
  </style>
+  <!-- 百度统计 (Baidu Tongji) -->
+  <script>
+  var _hmt = _hmt || [];
+  (function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ec3b243ae22caefbcf1c96eb0b68e183";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+  })();
+  </script>
 </head>
 <body>
 
@@ -172,19 +207,19 @@
   <div class="container">
    <div class="section-header" style="text-align:center;">
     <span class="eyebrow">客家祖地 · 名相故里</span>
-    <h2>从龙苑农庄出发，3 个必访景点</h2>
+    <h2>从龙苑农庄出发，3 个必访景点 + 2 个推荐景点</h2>
     <span class="section-divider"></span>
     <p style="max-width:760px;margin:1rem auto 0;color:#5a4530;line-height:1.8;">
      隘子镇地处粤北山区，是岭南著名的林业重镇与客家文化之乡。这里走出了盛唐贤相张九龄、抗日名将张发奎两位历史名人，更完整保留了中国民居"方围"系列的杰出代表——满堂客家大围。
-     从龙苑农庄开车出发，最远不超过 10 公里，就能一次打卡三大全国/省级重点文物保护单位。
+     从龙苑农庄开车出发，最远约 6 公里，就能一次打卡三大全国/省级重点文物保护单位。
     </p>
    </div>
 
    <div class="power-grid dist-grid" style="margin-top:2.5rem;">
-    <a href="#mantang" class="dist-card" aria-label="跳转到满堂客家大围章节">
+    <a href="#mantang" class="dist-card dist-card-4a" aria-label="跳转到满堂客家大围章节（国家AAAA级旅游景区）">
      <div class="dist-num"><span class="num">4</span><span class="dist-unit">km</span></div>
      <div class="dist-label">满堂客家大围</div>
-     <div class="dist-tip">全国重点文保 · 岭南第一围 →</div>
+     <div class="dist-tip">国家<span class="lv">AAAA</span>级旅游景区 · 岭南第一围 →</div>
     </a>
     <a href="#jiuzhi" class="dist-card" aria-label="跳转到张九龄故居祠堂章节">
      <div class="dist-num"><span class="num">6</span><span class="dist-unit">km</span></div>
@@ -192,14 +227,41 @@
      <div class="dist-tip">唐代贤相故里 · 1340年祖宅 →</div>
     </a>
     <a href="#zhangfakui" class="dist-card" aria-label="跳转到张发奎故居章节">
-     <div class="dist-num"><span class="num">5</span><span class="dist-unit">km</span></div>
+     <div class="dist-num"><span class="num">4</span><span class="dist-unit">km</span></div>
      <div class="dist-label">张发奎故居（贵庐）</div>
      <div class="dist-tip">省级文保 · 1937中西合璧别墅 →</div>
     </a>
-    <a href="#mantang" class="dist-card dist-card-static" aria-label="跳转到满堂客家大围 4A 景区评级信息">
-     <div class="dist-num"><span class="num">AAAA</span></div>
-     <div class="dist-label">满堂客家大围旅游区</div>
-     <div class="dist-tip">国家 AAAA 级旅游景区 · 详见下文 →</div>
+   </div>
+
+   <div class="section-header" style="text-align:center;margin-top:3.5rem;">
+    <span class="eyebrow">山水之间 · 周边推荐</span>
+    <h2>再走远一点，2 个周边推荐景点</h2>
+    <span class="section-divider"></span>
+    <p style="max-width:760px;margin:1rem auto 0;color:#5a4530;line-height:1.8;">
+      看完客家围屋与名人故里，想再亲近自然？从龙苑农庄出发半小时车程内，还有一处世界生物圈保护区与一条"广东小九寨沟"般的溪谷，适合带家人徒步、避暑、看星空。
+    </p>
+   </div>
+
+   <div class="nearby-grid">
+    <a href="#chebaling" class="nearby-card" aria-label="查看车八岭国家级自然保护区详细介绍">
+     <img src="images/attractions/车八岭/chebaling-1.webp" alt="车八岭国家级自然保护区云海森林" loading="lazy">
+     <div>
+      <span class="nearby-badge">景点四 · 生态秘境</span>
+      <h3>车八岭国家级自然保护区</h3>
+      <div class="nearby-dist">距农庄约 23 公里 / 约 31 分钟</div>
+      <p>世界生物圈保护区，森林覆盖率 96%，野生植物 1880 种、野生动物 1615 种。自然博物馆、3.5 公里森林徒步路线，是亲子科普与生态徒步的好去处。</p>
+      <span class="nearby-more">查看详细介绍</span>
+     </div>
+    </a>
+    <a href="#huangshikeng" class="nearby-card" aria-label="查看黄石坑风景区详细介绍">
+     <img src="images/attractions/黄石坑/huangshikeng-1.webp" alt="黄石坑风景区航拍溪谷" loading="lazy">
+     <div>
+      <span class="nearby-badge">景点五 · 玩水避暑</span>
+      <h3>黄石坑风景区</h3>
+      <div class="nearby-dist">距农庄约 32 公里 / 约 32 分钟</div>
+      <p>又名黄石清溪景区，有"广东小九寨沟"美誉。10 公里黄石河谷、清澈深潭与黄腊石河床，配套亲水平台与露营服务，是粤北夏日避暑玩水地。</p>
+      <span class="nearby-more">查看详细介绍</span>
+     </div>
     </a>
    </div>
   </div>
@@ -280,7 +342,7 @@
     <div class="attraction-hero-text">
      <p>张九龄故居位于<strong>始兴县隘子镇湖湾村石头塘</strong>，始建于唐上元二年（公元 675 年），是张九龄的父亲张宏愈迁居始兴隘子时所建，距今已有 <strong>1350 年</strong>历史。故居坐西朝东，背靠七星墩山峰，前有一口荷花池塘，是典型的青砖红木客家民宅。</p>
      <p>故居祠堂占地面积 <strong>2000 平方米</strong>，建筑面积 <strong>864 平方米</strong>，由 <strong>3 厅、2 院、12 厢房</strong>组成，内设宗祠，供奉张宏愈、张九龄父子牌位。2010 年农历九月初八启动重建，2013 年 10 月竣工，来自泰国及国内 12 省市 3000 多名张氏后裔齐聚寻根祭祖。</p>
-     <p>故居旁的<strong>"宰相桂"</strong>已有 150 年树龄，相传是年幼的张九龄亲手栽种。"桂冠"一词据说便源于此处——先生用桂花枝叶做成的花环奖励勤学的小九龄。此外，故居外有长约 <strong>1.5 公里</strong>的千年古道，是张宏愈用河卵石砌成、当地通往外界的唯一通道。</p>
+     <p>故居屋后有一棵 150 年树龄的<strong>"宰相桂"</strong>，相传为张九龄幼年所栽原树的旁支。"桂冠"一词据说便源于此处——先生用桂花枝叶做成的花环奖励勤学的小九龄。此外，故居外有长约 <strong>1.5 公里</strong>的千年古道，是张宏愈用河卵石砌成、当地通往外界的唯一通道。</p>
     </div>
     <div class="attraction-hero-img">
      <div class="media-card-media" aria-label="张九龄故居祠堂屋脊">
@@ -387,6 +449,99 @@
  </article>
 
 
+
+ <!-- ═══ 车八岭国家级自然保护区 ═══ -->
+ <article class="attraction-article" id="chebaling" aria-label="车八岭国家级自然保护区">
+  <div class="container">
+   <div style="text-align:center;">
+    <span class="attraction-eyebrow">景点四 · 生态秘境</span>
+    <h2 class="attraction-title">车八岭国家级自然保护区</h2>
+    <p class="attraction-subtitle">世界生物圈保护区 · 物种宝库、南岭明珠 · 距农庄约 23 公里 / 约 31 分钟</p>
+   </div>
+
+   <div class="attraction-hero">
+    <div class="attraction-hero-img">
+     <div class="media-card-media" aria-label="车八岭云海森林">
+      <img src="images/attractions/车八岭/chebaling-1.webp" alt="车八岭国家级自然保护区云海森林" loading="lazy" width="900" height="480">
+     </div>
+    </div>
+    <div class="attraction-hero-text">
+     <p>车八岭位于<strong>始兴县罗坝镇大水村</strong>，是 1981 年建立的国家级自然保护区，也是<strong>世界生物圈保护区</strong>成员。保护区总面积约 <strong>75 平方公里</strong>，植被覆盖率高达 <strong>96%</strong>，拥有野生植物 1880 种、野生动物 1615 种，被誉为<strong>"物种宝库、南岭明珠"</strong>。</p>
+     <p>区内设有<strong>自然博物馆</strong>（藏有 3 万余份动植物标本）与 <strong>3.5 公里</strong>森林徒步路线，开放时间 8:00—17:30，是亲子科普与生态徒步的绝佳去处。</p>
+    </div>
+   </div>
+
+   <div class="attraction-stats">
+    <div class="attraction-stat"><div class="num">75<span style="font-size:.7em;">km²</span></div><div class="lbl">保护区总面积</div></div>
+    <div class="attraction-stat"><div class="num">96<span style="font-size:.7em;">%</span></div><div class="lbl">植被覆盖率</div></div>
+    <div class="attraction-stat"><div class="num">1880<span style="font-size:.7em;">种</span></div><div class="lbl">野生植物</div></div>
+    <div class="attraction-stat"><div class="num">1981</div><div class="lbl">建区年份</div></div>
+   </div>
+
+   <div class="attraction-extra">
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/车八岭/chebaling-2.webp" alt="车八岭航拍林海" loading="lazy" width="400" height="300"></div>
+     <div class="cap">航拍林海：植被覆盖率 96% 的绿色宝库</div>
+    </div>
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/车八岭/chebaling-3.webp" alt="车八岭珍稀野生鸟类" loading="lazy" width="400" height="300"></div>
+     <div class="cap">红外相机记录的珍稀鸟类</div>
+    </div>
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/车八岭/chebaling-4.webp" alt="车八岭林间溪流与野生鸳鸯" loading="lazy" width="400" height="300"></div>
+     <div class="cap">林间溪流：野生动物的栖息家园</div>
+    </div>
+   </div>
+  </div>
+ </article>
+
+
+ <!-- ═══ 黄石坑风景区 ═══ -->
+ <article class="attraction-article" id="huangshikeng" aria-label="黄石坑风景区">
+  <div class="container">
+   <div style="text-align:center;">
+    <span class="attraction-eyebrow">景点五 · 玩水避暑</span>
+    <h2 class="attraction-title">黄石坑风景区</h2>
+    <p class="attraction-subtitle">又名黄石清溪景区 · "广东小九寨沟" · 距农庄约 32 公里 / 约 32 分钟</p>
+   </div>
+
+   <div class="attraction-hero">
+    <div class="attraction-hero-img">
+     <div class="media-card-media" aria-label="黄石坑航拍河谷">
+      <img src="images/attractions/黄石坑/huangshikeng-1.webp" alt="黄石坑风景区航拍溪谷" loading="lazy" width="900" height="600">
+     </div>
+    </div>
+    <div class="attraction-hero-text">
+     <p>黄石坑又名<strong>黄石清溪景区</strong>，当地人称<strong>“火坑”</strong>，位于深渡水瑶族乡 G220 旁。谷内有<strong>超 10 公里长</strong>的黄石河谷，河床遍布优质黄腊石，溪水顺山势形成众多天然深潭，水质清澈见底，素有<strong>"广东小九寨沟"</strong>的美誉，是夏季粤北热门的避暑玩水地。</p>
+     <p>景区配套停车场、游客服务中心、亲水平台（古渡口）、沿江休闲步道与露营服务，可体验瑶乡风情与瑶绣、瑶浴等非遗产品。</p>
+     <p class="text-center" style="color:#b3402f;font-size:.95rem;margin-top:.8rem;">⚠️ 安全提示：黄石坑为野外景观，春夏雨季河水湍急，请遵守现场指引，照看好老人小孩，不要私自下河。</p>
+    </div>
+   </div>
+
+   <div class="attraction-stats">
+    <div class="attraction-stat"><div class="num">10<span style="font-size:.7em;">km+</span></div><div class="lbl">黄石河谷长度</div></div>
+    <div class="attraction-stat"><div class="num">G220</div><div class="lbl">深渡水瑶族乡</div></div>
+    <div class="attraction-stat"><div class="num">亲水</div><div class="lbl">露营 / 溯溪 / 戏水</div></div>
+    <div class="attraction-stat"><div class="num">瑶乡</div><div class="lbl">瑶绣 · 瑶浴非遗</div></div>
+   </div>
+
+   <div class="attraction-extra">
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/黄石坑/huangshikeng-2.webp" alt="黄石坑黄腊石河床溪流" loading="lazy" width="400" height="300"></div>
+     <div class="cap">河床黄腊石：清澈见底的天然深潭</div>
+    </div>
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/黄石坑/huangshikeng-3.webp" alt="黄石坑碧溪蓝天" loading="lazy" width="400" height="300"></div>
+     <div class="cap">碧溪蓝天：夏季避暑玩水地</div>
+    </div>
+    <div class="extra-item">
+     <div class="media-card-media"><img src="images/attractions/黄石坑/huangshikeng-4.webp" alt="黄石坑山间瀑布" loading="lazy" width="400" height="400"></div>
+     <div class="cap">山间瀑布：瑶乡秘境</div>
+    </div>
+   </div>
+  </div>
+ </article>
+
  <!-- ═══ 游玩项目 ═══ -->
  <section class="section section-alt fade-in" aria-label="周边游玩项目">
   <div class="container">
@@ -422,9 +577,9 @@
 
    <div style="text-align:center;margin-top:2.5rem;">
     <p style="color:#5a4530;font-size:1rem;line-height:1.8;max-width:720px;margin:0 auto 1.5rem;">
-     以上游玩项目大多在龙苑农庄 5-10 公里范围内，可以请前台帮忙预约当地向导或安排专车接送。
+     以上近郊游玩项目大多在龙苑农庄 6 公里范围内，更远还有车八岭（约23公里）、黄石坑（约32公里）等生态景点。
     </p>
-    <a href="tel:13435118194" class="btn btn-primary btn-lg">📞 预约游玩路线</a>
+    <a href="tel:13435118194" class="btn btn-primary btn-lg">📞 游玩咨询</a>
    </div>
   </div>
  </section>
@@ -482,7 +637,7 @@
     </div>
     <div class="faq-item">
      <button class="faq-q" aria-expanded="false">从龙苑农庄出发，自驾怎么走？<span class="faq-icon">+</span></button>
-     <div class="faq-a"><div class="faq-a-inner">满堂客家大围约 4 公里，车程 8 分钟；张九龄故居祠堂约 6 公里，车程 12 分钟；张发奎故居（贵庐）位于风度村，约 5 公里，车程 10 分钟。三个景点之间相距不远，可一上午连游。</div></div>
+     <div class="faq-a"><div class="faq-a-inner">满堂客家大围约 4 公里，车程 8 分钟；张九龄故居祠堂约 6 公里，车程 12 分钟；张发奎故居（贵庐）位于风度村，约 4 公里，车程 7 分钟。三个景点之间相距不远，可一上午连游。</div></div>
     </div>
     <div class="faq-item">
      <button class="faq-q" aria-expanded="false">可以请农庄安排专车和导游吗？<span class="faq-icon">+</span></button>
@@ -501,7 +656,7 @@
   "@type": "FAQPage",
   "mainEntity": [
    { "@type": "Question", "name": "景点开放时间和门票情况？", "acceptedAnswer": { "@type": "Answer", "text": "满堂客家大围旅游区全年开放，门票以景区现场公示为准；张九龄故居祠堂、张发奎故居（贵庐）常年可参观、免费开放。" } },
-   { "@type": "Question", "name": "从龙苑农庄出发，自驾怎么走？", "acceptedAnswer": { "@type": "Answer", "text": "满堂大围约 4 公里、张九龄故居约 6 公里、张发奎故居（贵庐）约 5 公里，三个景点可一上午连游。" } },
+   { "@type": "Question", "name": "从龙苑农庄出发，自驾怎么走？", "acceptedAnswer": { "@type": "Answer", "text": "满堂大围约 4 公里、张九龄故居约 6 公里、张发奎故居（贵庐）约 4 公里，三个景点可一上午连游。" } },
    { "@type": "Question", "name": "可以请农庄安排专车和导游吗？", "acceptedAnswer": { "@type": "Answer", "text": "可以，致电 13435118194 预约本地司机、向导及温泉/采摘/戏水一站式接送。" } },
    { "@type": "Question", "name": "带着老人小孩玩，节奏怎么安排？", "acceptedAnswer": { "@type": "Answer", "text": "推荐 2 天 1 晚：第一天上午满堂大围、下午九龄故居与张发奎故居；第二天上午泡温泉或摘三华李，下午戏水或罗氏虾。" } }
   ]
@@ -515,6 +670,19 @@
     <div class="footer-brand">
      <h3>龙苑农庄</h3>
      <p>2010年成立至今营业16年，张九龄第43代后裔创办。<br>集客家美食、山景民宿、文化体验于一体，<br>央视《味道》、广东卫视《湾区焦点报道》推荐品牌。</p>
+     <div class="footer-qr-wrap">
+      <div class="footer-qr-item">
+       <img src="images/qrcodes/qr-douyin-official.png" alt="龙苑农庄抖音官方账号二维码" loading="lazy" width="112" height="112">
+       <span>抖音官方账号</span>
+       <small>@龙苑农庄</small>
+      </div>
+      <div class="footer-qr-item">
+       <img src="images/qrcodes/qr-channels-official.png" alt="龙苑农庄微信视频号官方账号二维码" loading="lazy" width="112" height="112">
+       <span>视频号官方账号</span>
+       <small>始兴龙苑农庄</small>
+      </div>
+     </div>
+     <p class="footer-qr-tip">扫码关注官方账号，第一时间看农庄新鲜事</p>
     </div>
     <div>
      <h4>快速导航</h4>
@@ -531,7 +699,7 @@
      <h4>联系方式</h4>
      <ul class="footer-links">
       <li>📞 13435118194</li>
-      <li>📞 1504541893</li>
+      <li>📞 15014541893</li>
       <li>📍 韶关市始兴县隘子镇<br>茶头排三岔路口</li>
      </ul>
     </div>

@@ -908,3 +908,256 @@ footer .footer-bottom img {
   line-height: 1.6;
 }
 
+
+/* ─── 历年招牌门面照片轮播（首页） ─── */
+.facade-carousel { padding: 4rem 0 3rem; background: #FFF9F2; }
+
+.facade-stage {
+  position: relative;
+  height: clamp(320px, 52vw, 540px);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #FBF5EC;
+  box-shadow: 0 12px 40px rgba(122, 63, 30, 0.14);
+  touch-action: pan-y;
+  cursor: grab;
+}
+.facade-stage.is-dragging { cursor: grabbing; }
+
+.facade-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.facade-slide {
+  flex: 0 0 100%;
+  height: 100%;
+  margin: 0;
+}
+.facade-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* 完整显示招牌字，不裁切 */
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.facade-caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 2.4rem 1.4rem 1rem;
+  background: linear-gradient(to top, rgba(42, 28, 18, 0.72), rgba(42, 28, 18, 0));
+  color: #FFF7EF;
+  pointer-events: none;
+}
+.facade-caption .facade-tag {
+  display: inline-block;
+  background: var(--color-stim, #E2620E);
+  color: #FFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.35rem;
+}
+.facade-caption p { margin: 0; font-size: 0.95rem; font-weight: 600; }
+
+.facade-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px; height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--color-stim, #E2620E);
+  font-size: 1.7rem;
+  line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 14px rgba(42, 28, 18, 0.22);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  z-index: 2;
+}
+.facade-btn:hover { background: var(--color-stim, #E2620E); color: #FFF; }
+.facade-btn:focus-visible { outline: 3px solid var(--color-stim-light, #F4842B); outline-offset: 2px; }
+.facade-prev { left: 14px; }
+.facade-next { right: 14px; }
+
+.facade-counter {
+  position: absolute;
+  top: 14px; right: 14px;
+  background: rgba(42, 28, 18, 0.55);
+  color: #FFF;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  z-index: 2;
+}
+
+.facade-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+}
+.facade-dot {
+  width: 9px; height: 9px;
+  border: none;
+  border-radius: 999px;
+  background: #E4CDB4;
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.25s, background 0.25s;
+}
+.facade-dot.is-active { width: 26px; background: var(--color-stim, #E2620E); }
+.facade-dot:focus-visible { outline: 2px solid var(--color-stim, #E2620E); outline-offset: 2px; }
+
+@media (max-width: 640px) {
+  .facade-carousel { padding: 2.6rem 0 2.2rem; }
+  .facade-stage { height: min(78vw, 420px); border-radius: 12px; }
+  .facade-btn { width: 38px; height: 38px; font-size: 1.4rem; }
+  .facade-prev { left: 8px; }
+  .facade-next { right: 8px; }
+}
+
+/* ─── 农庄民宿门面 · 3 图横向平铺（替代原轮播） ─── */
+.facade-showcase { padding: 4rem 0 3rem; background: #FFF9F2; }
+.facade-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.facade-cell {
+  margin: 0;
+  background: #FFF;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(122, 63, 30, 0.10);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--duration-base, .3s) ease, box-shadow var(--duration-base, .3s) ease;
+}
+.facade-cell:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(122, 63, 30, 0.18); }
+.facade-cell img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  background: #FBF5EC;
+}
+.facade-cell figcaption {
+  padding: .85rem 1rem 1.05rem;
+  text-align: center;
+}
+.facade-cell figcaption .facade-tag {
+  display: inline-block;
+  background: var(--color-stim, #E2620E);
+  color: #FFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  margin-bottom: .35rem;
+}
+.facade-cell figcaption .facade-tag--store { background: #FFF; color: #E2620E; border: 1px solid #E2620E; margin-right: .28rem; }
+.facade-cell figcaption p { margin: 0; font-size: 0.86rem; color: #6a4f33; line-height: 1.5; }
+@media (max-width: 900px) {
+  .facade-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 460px) {
+  .facade-grid { grid-template-columns: 1fr; }
+  .facade-cell img { height: 230px; }
+}
+
+/* ─── 媒体认可：2 卡放大 + 报道时间徽章（2026-09-21） ─── */
+.media-grid--duo {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 980px;
+  margin-inline: auto;
+  gap: 1.75rem;
+}
+.media-grid--duo .media-card { display: flex; flex-direction: column; padding: 2rem 1.75rem; }
+.media-grid--duo .media-card .media-source { margin-top: auto; }
+.media-grid--duo .media-card h3 { font-size: 1.5rem; }
+.media-grid--duo .media-card p { font-size: .97rem; line-height: 1.75; }
+.media-grid--duo .media-card .media-card-img { aspect-ratio: 16 / 9; }
+/* 媒体卡说明单行展示且不换行 + 按钮居中不拉伸 */
+.media-grid--duo .media-card p.media-desc-oneline {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.media-grid--duo .media-card .media-link-btn {
+  align-self: center;
+  justify-content: center;
+  text-align: center;
+}
+.media-year {
+  display: inline-block;
+  background: #f08300;
+  color: #fff;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+  padding: .18rem .72rem;
+  border-radius: 999px;
+  margin: .1rem 0 .55rem;
+}
+@media (max-width: 900px) {
+  .media-grid--duo { grid-template-columns: 1fr; max-width: 560px; gap: 1.4rem; }
+}
+
+/* ═══ 页脚左下角：抖音 / 视频号官方账号二维码 ═══ */
+.footer-qr-wrap {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  max-width: 300px;
+}
+.footer-qr-item {
+  text-align: center;
+  line-height: 1.4;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.footer-qr-item img {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto .35rem;
+  background: #fff;
+  border-radius: 6px;
+  padding: 2px;
+  box-shadow: 0 2px 10px rgba(122,63,30,.14);
+}
+.footer-qr-item span {
+  display: block;
+  font-size: .82rem;
+  color: #6a4f33;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.footer-qr-item small {
+  display: block;
+  font-size: .74rem;
+  color: #8a7259;
+  margin-top: .12rem;
+  white-space: nowrap;
+}
+.footer-qr-tip {
+  margin-top: .55rem !important;
+  font-size: .76rem !important;
+  color: #b3402f !important;
+  font-weight: 600;
+}
+@media (max-width: 900px) {
+  .footer-qr-item img { width: 96px; height: 96px; }
+}
