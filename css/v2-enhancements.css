@@ -1161,3 +1161,70 @@ footer .footer-bottom img {
 @media (max-width: 900px) {
   .footer-qr-item img { width: 96px; height: 96px; }
 }
+
+/* ─── 意见收集箱 · 跳转腾讯文档反馈表 ─── */
+.feedback-cta-box {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.feedback-cta-lead {
+  font-size: .92rem;
+  color: #6a4f33;
+  line-height: 1.7;
+  margin: 0 0 1rem;
+}
+.feedback-cta-list {
+  list-style: none;
+  margin: 0 0 1.4rem;
+  padding: .9rem 1.1rem;
+  background: rgba(240, 131, 0, .06);
+  border: 1px solid rgba(240, 131, 0, .18);
+  border-radius: 10px;
+}
+.feedback-cta-list li {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  font-size: .88rem;
+  color: #5a422c;
+  line-height: 1.9;
+}
+.feedback-cta-list li span {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f08300;
+  color: #fff;
+  font-size: .72rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 20px;
+}
+.feedback-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+  font-size: 1.05rem;
+}
+.feedback-cta-btn:hover { transform: translateY(-2px); }
+.feedback-cta-note {
+  margin: .65rem 0 0 !important;
+  font-size: .8rem !important;
+  color: #8a7259 !important;
+  text-align: center;
+  line-height: 1.6;
+}
+.feedback-cta-alt {
+  margin: .8rem 0 0 !important;
+  padding-top: .8rem;
+  border-top: 1px dashed rgba(122, 63, 30, .2);
+  font-size: .8rem !important;
+  color: #6a4f33 !important;
+  line-height: 1.7;
+}
+.feedback-cta-alt strong { color: #b3402f; }

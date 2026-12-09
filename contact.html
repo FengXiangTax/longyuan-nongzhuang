@@ -181,51 +181,20 @@
       <p style="font-size:0.85rem;color:var(--color-stim-dark);background:var(--color-stim-glow);padding:0.6rem 0.9rem;border-radius:8px;margin-bottom:1.4rem;">
        🎯 您可以告诉我们：菜品/住宿体验、设施建议、服务细节、希望增加的体验等。您的每一条留言，我们都会认真阅读。
       </p>
-      <form class="contact-form" action="https://formsubmit.co/ajax/market@longyuannz.cn" method="POST">
-       <input type="hidden" name="_subject" value="【龙苑农庄官网】新意见反馈">
-       <input type="hidden" name="_captcha" value="false">
-       <input type="text" name="_honey" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true">
-       <div class="form-fields">
-        <div class="form-row">
-         <div class="form-group">
-          <label for="name">您的称呼 <span style="color:var(--color-accent)">*</span></label>
-          <input type="text" id="name" name="name" placeholder="请输入称呼" required>
-         </div>
-         <div class="form-group">
-          <label for="phone">联系电话</label>
-          <input type="tel" id="phone" name="phone" placeholder="方便回访您的手机号">
-         </div>
-        </div>
-
-        <div class="form-group">
-         <label for="category">反馈类型</label>
-         <select id="category" name="category">
-          <option value="">请选择反馈类型</option>
-          <option value="dining">餐饮体验</option>
-          <option value="homestay">民宿入住</option>
-          <option value="service">服务建议</option>
-          <option value="facility">设施环境</option>
-          <option value="praise">表扬点赞</option>
-          <option value="other">其他意见</option>
-         </select>
-        </div>
-
-        <div class="form-group">
-         <label for="message">意见内容 <span style="color:var(--color-accent)">*</span></label>
-         <textarea id="message" name="message" placeholder="请写下您的具体意见或建议，细节越具体越有助于我们改进，例如：到店日期、菜品/房型、当时的情况、您的期望…" required></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-primary form-submit">提交意见</button>
-       </div>
-
-       <div class="form-success">
-        <div class="form-success-icon">💌</div>
-        <h3>感谢您的反馈！</h3>
-        <p>我们会认真阅读每一条意见，不断提升农庄和民宿的综合水平，<br>服务好一直支持我们的用户。</p>
-        <p style="font-size:0.875rem;color:var(--color-text-light);">紧急事宜请直接致电 134 3511 8194</p>
-        <button type="button" class="btn btn-secondary mt-md" onclick="location.reload()">继续留言</button>
-       </div>
-      </form>
+      <div class="feedback-cta-box">
+       <p class="feedback-cta-lead">填写只需约 1 分钟，提交后农庄会第一时间收到并认真阅读。</p>
+       <ul class="feedback-cta-list">
+        <li><span>1</span>您的称呼（必填）</li>
+        <li><span>2</span>联系电话（选填，方便回访）</li>
+        <li><span>3</span>反馈类型：餐饮 / 住宿 / 服务 / 设施 / 其他</li>
+        <li><span>4</span>具体意见或建议（必填）</li>
+       </ul>
+       <a class="btn btn-primary form-submit feedback-cta-btn"
+          href="https://docs.qq.com/form/page/DZEdxVkJxeHRvSVVi"
+          target="_blank" rel="noopener noreferrer">填写意见反馈 <span aria-hidden="true">→</span></a>
+       <p class="feedback-cta-note">点击后在新窗口打开反馈表，提交即送达，无需注册登录。</p>
+       <p class="feedback-cta-alt">不方便在线填写？直接致电 <strong>134 3511 8194</strong>，或发邮件至 <strong>market@longyuannz.cn</strong>，我们一样收得到。</p>
+      </div>
      </div>
     </div>
    </div>
