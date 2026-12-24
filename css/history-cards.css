@@ -26,7 +26,7 @@
 
 .history-card .history-media img[src*="history-dapaidang-1990s"] { object-position: center 32%; }
 .history-card .history-media img[src*="history-tongli-bridge-1997"] { object-position: center 50%; }
-.history-card .history-media img[src*="history-old-site-2010"] { object-position: center 42%; }
+.history-card .history-media img[src*="history-old-site-2010"] { object-position: center 20%; }
 
 .history-caption {
   position: absolute;
